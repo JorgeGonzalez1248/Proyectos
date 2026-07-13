@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha territorial | ICIAR</title>
+    <link rel="stylesheet" href="ficha-comuna.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="topbar-detail">
+        <div class="brand-detail">
+            <div class="brand-mark">IC</div>
+            <div>
+                <strong>ICIAR</strong>
+                <span>Sistema de Monitoreo Territorial</span>
+            </div>
+        </div>
+
+        <button type="button" id="cerrarVentana">Cerrar ficha</button>
+    </header>
+
+    <main class="detail-page">
+        <section class="hero">
+            <div>
+                <small>FICHA TERRITORIAL COMUNAL</small>
+                <h1 id="nombreComuna">Cargando comuna…</h1>
+                <p>
+                    Resumen consolidado de indicadores, evolución y proyectos
+                    asociados al territorio seleccionado.
+                </p>
+            </div>
+
+            <div id="nivelGestion" class="priority-badge">Cargando…</div>
+        </section>
+
+        <section class="kpi-grid" aria-label="Indicadores principales">
+            <article>
+                <span>Proyectos</span>
+                <strong id="kpiProyectos">0</strong>
+            </article>
+            <article>
+                <span>Usuarios</span>
+                <strong id="kpiUsuarios">0</strong>
+            </article>
+            <article>
+                <span>Registros</span>
+                <strong id="kpiRegistros">0</strong>
+            </article>
+            <article>
+                <span>Alertas</span>
+                <strong id="kpiAlertas">0</strong>
+            </article>
+        </section>
+
+        <section class="content-grid">
+            <article class="panel">
+                <div class="panel-title">
+                    <div>
+                        <small>EVOLUCIÓN TERRITORIAL</small>
+                        <h2>Evolución de registros</h2>
+                    </div>
+                    <span>Últimos 6 meses</span>
+                </div>
+                <div class="chart-wrap">
+                    <canvas id="graficoLinea"></canvas>
+                </div>
+            </article>
+
+            <article class="panel">
+                <div class="panel-title">
+                    <div>
+                        <small>DISTRIBUCIÓN</small>
+                        <h2>Estado de proyectos</h2>
+                    </div>
+                </div>
+                <div class="chart-wrap">
+                    <canvas id="graficoBarras"></canvas>
+                </div>
+            </article>
+        </section>
+
+        <section class="panel projects-panel">
+            <div class="panel-title">
+                <div>
+                    <small>GESTIÓN TERRITORIAL</small>
+                    <h2>Proyectos asociados</h2>
+                </div>
+                <span id="cantidadProyectos">0 proyectos</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Proyecto</th>
+                            <th>Responsable</th>
+                            <th>Estado</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaProyectos"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="ficha-comuna.js"></script>
+</body>
+</html>

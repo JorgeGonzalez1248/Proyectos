@@ -1,0 +1,3443 @@
+{
+    "indicadores": {
+        "proyectos": 171,
+        "usuarios": 4047,
+        "registros": 24497,
+        "alertas": 135
+    },
+    "grafico": {
+        "meses": [
+            "Enero",
+            "Febrero",
+            "Marzo",
+            "Abril",
+            "Mayo",
+            "Junio"
+        ],
+        "valores": [
+            1250,
+            1480,
+            1390,
+            1710,
+            1960,
+            2210
+        ]
+    },
+    "graficoAnual": {
+        "meses": [
+            "Enero",
+            "Febrero",
+            "Marzo",
+            "Abril",
+            "Mayo",
+            "Junio",
+            "Julio",
+            "Agosto",
+            "Septiembre",
+            "Octubre",
+            "Noviembre",
+            "Diciembre"
+        ],
+        "valores": [
+            620,
+            710,
+            780,
+            860,
+            920,
+            1010,
+            1090,
+            1180,
+            1260,
+            1370,
+            1490,
+            1600
+        ]
+    },
+    "graficoBarras": {
+        "proyectos": [
+            "Activos",
+            "En pausa",
+            "Finalizados"
+        ],
+        "valores": [
+            95,
+            19,
+            57
+        ]
+    },
+    "proyectos": [
+        {
+            "nombre": "Proyecto Santo Domingo 1",
+            "estado": "Activo",
+            "responsable": "Carlos",
+            "comuna": "Santo Domingo",
+            "fecha": "02/07/2026"
+        },
+        {
+            "nombre": "Proyecto Santo Domingo 2",
+            "estado": "En pausa",
+            "responsable": "María",
+            "comuna": "Santo Domingo",
+            "fecha": "03/07/2026"
+        },
+        {
+            "nombre": "Proyecto Santo Domingo 3",
+            "estado": "Finalizado",
+            "responsable": "Juan",
+            "comuna": "Santo Domingo",
+            "fecha": "04/07/2026"
+        },
+        {
+            "nombre": "Proyecto San Antonio 1",
+            "estado": "Activo",
+            "responsable": "María",
+            "comuna": "San Antonio",
+            "fecha": "03/07/2026"
+        },
+        {
+            "nombre": "Proyecto San Antonio 2",
+            "estado": "En pausa",
+            "responsable": "Juan",
+            "comuna": "San Antonio",
+            "fecha": "04/07/2026"
+        },
+        {
+            "nombre": "Proyecto Cartagena 1",
+            "estado": "Activo",
+            "responsable": "Juan",
+            "comuna": "Cartagena",
+            "fecha": "04/07/2026"
+        },
+        {
+            "nombre": "Proyecto Cartagena 2",
+            "estado": "En pausa",
+            "responsable": "Sofía",
+            "comuna": "Cartagena",
+            "fecha": "05/07/2026"
+        },
+        {
+            "nombre": "Proyecto Cartagena 3",
+            "estado": "Finalizado",
+            "responsable": "Diego",
+            "comuna": "Cartagena",
+            "fecha": "06/07/2026"
+        },
+        {
+            "nombre": "Proyecto El Tabo 1",
+            "estado": "Activo",
+            "responsable": "Sofía",
+            "comuna": "El Tabo",
+            "fecha": "05/07/2026"
+        },
+        {
+            "nombre": "Proyecto El Tabo 2",
+            "estado": "En pausa",
+            "responsable": "Diego",
+            "comuna": "El Tabo",
+            "fecha": "06/07/2026"
+        },
+        {
+            "nombre": "Proyecto El Quisco 1",
+            "estado": "Activo",
+            "responsable": "Diego",
+            "comuna": "El Quisco",
+            "fecha": "06/07/2026"
+        },
+        {
+            "nombre": "Proyecto El Quisco 2",
+            "estado": "En pausa",
+            "responsable": "Camila",
+            "comuna": "El Quisco",
+            "fecha": "07/07/2026"
+        }
+    ],
+    "comunas": {
+        "santo_domingo": {
+            "nombre": "Santo Domingo",
+            "proyectos": 7,
+            "usuarios": 41,
+            "registros": 252,
+            "alertas": 3,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    26,
+                    31,
+                    33,
+                    34,
+                    36,
+                    41
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    15,
+                    18,
+                    18,
+                    16,
+                    16,
+                    19,
+                    22,
+                    22,
+                    20,
+                    20,
+                    23,
+                    26
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Santo Domingo 1",
+                    "estado": "Activo",
+                    "responsable": "Carlos",
+                    "comuna": "Santo Domingo",
+                    "fecha": "02/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Santo Domingo 2",
+                    "estado": "En pausa",
+                    "responsable": "María",
+                    "comuna": "Santo Domingo",
+                    "fecha": "03/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Santo Domingo 3",
+                    "estado": "Finalizado",
+                    "responsable": "Juan",
+                    "comuna": "Santo Domingo",
+                    "fecha": "04/07/2026"
+                }
+            ]
+        },
+        "san_antonio": {
+            "nombre": "San Antonio",
+            "proyectos": 2,
+            "usuarios": 64,
+            "registros": 409,
+            "alertas": 6,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    42,
+                    50,
+                    54,
+                    54,
+                    57,
+                    66
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    24,
+                    28,
+                    29,
+                    27,
+                    27,
+                    31,
+                    35,
+                    35,
+                    34,
+                    34,
+                    37,
+                    41
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto San Antonio 1",
+                    "estado": "Activo",
+                    "responsable": "María",
+                    "comuna": "San Antonio",
+                    "fecha": "03/07/2026"
+                },
+                {
+                    "nombre": "Proyecto San Antonio 2",
+                    "estado": "En pausa",
+                    "responsable": "Juan",
+                    "comuna": "San Antonio",
+                    "fecha": "04/07/2026"
+                }
+            ]
+        },
+        "cartagena": {
+            "nombre": "Cartagena",
+            "proyectos": 7,
+            "usuarios": 87,
+            "registros": 566,
+            "alertas": 1,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    58,
+                    70,
+                    74,
+                    75,
+                    79,
+                    91
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    34,
+                    39,
+                    39,
+                    37,
+                    38,
+                    43,
+                    48,
+                    48,
+                    46,
+                    47,
+                    52,
+                    57
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Cartagena 1",
+                    "estado": "Activo",
+                    "responsable": "Juan",
+                    "comuna": "Cartagena",
+                    "fecha": "04/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Cartagena 2",
+                    "estado": "En pausa",
+                    "responsable": "Sofía",
+                    "comuna": "Cartagena",
+                    "fecha": "05/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Cartagena 3",
+                    "estado": "Finalizado",
+                    "responsable": "Diego",
+                    "comuna": "Cartagena",
+                    "fecha": "06/07/2026"
+                }
+            ]
+        },
+        "el_tabo": {
+            "nombre": "El Tabo",
+            "proyectos": 2,
+            "usuarios": 110,
+            "registros": 723,
+            "alertas": 4,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    74,
+                    90,
+                    96,
+                    96,
+                    102,
+                    117
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    43,
+                    49,
+                    50,
+                    48,
+                    48,
+                    55,
+                    61,
+                    62,
+                    59,
+                    60,
+                    66,
+                    72
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto El Tabo 1",
+                    "estado": "Activo",
+                    "responsable": "Sofía",
+                    "comuna": "El Tabo",
+                    "fecha": "05/07/2026"
+                },
+                {
+                    "nombre": "Proyecto El Tabo 2",
+                    "estado": "En pausa",
+                    "responsable": "Diego",
+                    "comuna": "El Tabo",
+                    "fecha": "06/07/2026"
+                }
+            ]
+        },
+        "el_quisco": {
+            "nombre": "El Quisco",
+            "proyectos": 7,
+            "usuarios": 133,
+            "registros": 880,
+            "alertas": 7,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    90,
+                    109,
+                    116,
+                    116,
+                    124,
+                    142
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    53,
+                    60,
+                    61,
+                    58,
+                    59,
+                    66,
+                    74,
+                    75,
+                    72,
+                    73,
+                    80,
+                    88
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto El Quisco 1",
+                    "estado": "Activo",
+                    "responsable": "Diego",
+                    "comuna": "El Quisco",
+                    "fecha": "06/07/2026"
+                },
+                {
+                    "nombre": "Proyecto El Quisco 2",
+                    "estado": "En pausa",
+                    "responsable": "Camila",
+                    "comuna": "El Quisco",
+                    "fecha": "07/07/2026"
+                },
+                {
+                    "nombre": "Proyecto El Quisco 3",
+                    "estado": "Finalizado",
+                    "responsable": "Pedro",
+                    "comuna": "El Quisco",
+                    "fecha": "08/07/2026"
+                }
+            ]
+        },
+        "algarrobo": {
+            "nombre": "Algarrobo",
+            "proyectos": 2,
+            "usuarios": 156,
+            "registros": 1037,
+            "alertas": 2,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    107,
+                    129,
+                    138,
+                    138,
+                    146,
+                    168
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    62,
+                    71,
+                    72,
+                    68,
+                    69,
+                    78,
+                    87,
+                    89,
+                    85,
+                    86,
+                    94,
+                    104
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Algarrobo 1",
+                    "estado": "Activo",
+                    "responsable": "Camila",
+                    "comuna": "Algarrobo",
+                    "fecha": "07/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Algarrobo 2",
+                    "estado": "En pausa",
+                    "responsable": "Pedro",
+                    "comuna": "Algarrobo",
+                    "fecha": "08/07/2026"
+                }
+            ]
+        },
+        "limache": {
+            "nombre": "Limache",
+            "proyectos": 7,
+            "usuarios": 179,
+            "registros": 1194,
+            "alertas": 5,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    122,
+                    148,
+                    158,
+                    158,
+                    168,
+                    193
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    71,
+                    82,
+                    83,
+                    79,
+                    80,
+                    90,
+                    100,
+                    102,
+                    98,
+                    99,
+                    109,
+                    119
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Limache 1",
+                    "estado": "Activo",
+                    "responsable": "Pedro",
+                    "comuna": "Limache",
+                    "fecha": "08/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Limache 2",
+                    "estado": "En pausa",
+                    "responsable": "Valentina",
+                    "comuna": "Limache",
+                    "fecha": "09/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Limache 3",
+                    "estado": "Finalizado",
+                    "responsable": "Tomás",
+                    "comuna": "Limache",
+                    "fecha": "10/07/2026"
+                }
+            ]
+        },
+        "quillota": {
+            "nombre": "Quillota",
+            "proyectos": 2,
+            "usuarios": 22,
+            "registros": 201,
+            "alertas": 0,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    20,
+                    24,
+                    26,
+                    26,
+                    28,
+                    32
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    12,
+                    14,
+                    14,
+                    12,
+                    12,
+                    15,
+                    17,
+                    17,
+                    15,
+                    15,
+                    17,
+                    20
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Quillota 1",
+                    "estado": "Activo",
+                    "responsable": "Valentina",
+                    "comuna": "Quillota",
+                    "fecha": "09/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Quillota 2",
+                    "estado": "En pausa",
+                    "responsable": "Tomás",
+                    "comuna": "Quillota",
+                    "fecha": "10/07/2026"
+                }
+            ]
+        },
+        "hijuelas": {
+            "nombre": "Hijuelas",
+            "proyectos": 7,
+            "usuarios": 45,
+            "registros": 358,
+            "alertas": 3,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    37,
+                    44,
+                    47,
+                    48,
+                    50,
+                    58
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    21,
+                    24,
+                    24,
+                    23,
+                    23,
+                    26,
+                    29,
+                    30,
+                    29,
+                    29,
+                    32,
+                    35
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Hijuelas 1",
+                    "estado": "Activo",
+                    "responsable": "Tomás",
+                    "comuna": "Hijuelas",
+                    "fecha": "10/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Hijuelas 2",
+                    "estado": "En pausa",
+                    "responsable": "Ana",
+                    "comuna": "Hijuelas",
+                    "fecha": "11/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Hijuelas 3",
+                    "estado": "Finalizado",
+                    "responsable": "Carlos",
+                    "comuna": "Hijuelas",
+                    "fecha": "12/07/2026"
+                }
+            ]
+        },
+        "olmue": {
+            "nombre": "Olmué",
+            "proyectos": 2,
+            "usuarios": 68,
+            "registros": 515,
+            "alertas": 6,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    53,
+                    64,
+                    68,
+                    68,
+                    72,
+                    83
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    30,
+                    35,
+                    35,
+                    33,
+                    34,
+                    38,
+                    43,
+                    43,
+                    41,
+                    42,
+                    46,
+                    51
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Olmué 1",
+                    "estado": "Activo",
+                    "responsable": "Ana",
+                    "comuna": "Olmué",
+                    "fecha": "11/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Olmué 2",
+                    "estado": "En pausa",
+                    "responsable": "Carlos",
+                    "comuna": "Olmué",
+                    "fecha": "12/07/2026"
+                }
+            ]
+        },
+        "la_cruz": {
+            "nombre": "La Cruz",
+            "proyectos": 7,
+            "usuarios": 91,
+            "registros": 672,
+            "alertas": 1,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    69,
+                    84,
+                    89,
+                    89,
+                    95,
+                    109
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    40,
+                    46,
+                    47,
+                    44,
+                    45,
+                    51,
+                    57,
+                    58,
+                    55,
+                    56,
+                    61,
+                    67
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto La Cruz 1",
+                    "estado": "Activo",
+                    "responsable": "Carlos",
+                    "comuna": "La Cruz",
+                    "fecha": "12/07/2026"
+                },
+                {
+                    "nombre": "Proyecto La Cruz 2",
+                    "estado": "En pausa",
+                    "responsable": "María",
+                    "comuna": "La Cruz",
+                    "fecha": "13/07/2026"
+                },
+                {
+                    "nombre": "Proyecto La Cruz 3",
+                    "estado": "Finalizado",
+                    "responsable": "Juan",
+                    "comuna": "La Cruz",
+                    "fecha": "14/07/2026"
+                }
+            ]
+        },
+        "calera": {
+            "nombre": "La Calera",
+            "proyectos": 2,
+            "usuarios": 114,
+            "registros": 829,
+            "alertas": 4,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    85,
+                    103,
+                    110,
+                    110,
+                    117,
+                    134
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    50,
+                    57,
+                    58,
+                    55,
+                    56,
+                    63,
+                    70,
+                    71,
+                    68,
+                    69,
+                    76,
+                    83
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto La Calera 1",
+                    "estado": "Activo",
+                    "responsable": "María",
+                    "comuna": "La Calera",
+                    "fecha": "13/07/2026"
+                },
+                {
+                    "nombre": "Proyecto La Calera 2",
+                    "estado": "En pausa",
+                    "responsable": "Juan",
+                    "comuna": "La Calera",
+                    "fecha": "14/07/2026"
+                }
+            ]
+        },
+        "nogales": {
+            "nombre": "Nogales",
+            "proyectos": 7,
+            "usuarios": 137,
+            "registros": 986,
+            "alertas": 7,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    101,
+                    122,
+                    130,
+                    130,
+                    138,
+                    159
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    59,
+                    68,
+                    69,
+                    65,
+                    66,
+                    75,
+                    83,
+                    85,
+                    81,
+                    82,
+                    90,
+                    99
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Nogales 1",
+                    "estado": "Activo",
+                    "responsable": "Juan",
+                    "comuna": "Nogales",
+                    "fecha": "14/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Nogales 2",
+                    "estado": "En pausa",
+                    "responsable": "Sofía",
+                    "comuna": "Nogales",
+                    "fecha": "15/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Nogales 3",
+                    "estado": "Finalizado",
+                    "responsable": "Diego",
+                    "comuna": "Nogales",
+                    "fecha": "16/07/2026"
+                }
+            ]
+        },
+        "valparaiso": {
+            "nombre": "Valparaíso",
+            "proyectos": 2,
+            "usuarios": 160,
+            "registros": 1143,
+            "alertas": 2,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    117,
+                    142,
+                    152,
+                    152,
+                    161,
+                    185
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    68,
+                    78,
+                    80,
+                    75,
+                    77,
+                    86,
+                    96,
+                    98,
+                    94,
+                    95,
+                    104,
+                    114
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Valparaíso 1",
+                    "estado": "Activo",
+                    "responsable": "Sofía",
+                    "comuna": "Valparaíso",
+                    "fecha": "15/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Valparaíso 2",
+                    "estado": "En pausa",
+                    "responsable": "Diego",
+                    "comuna": "Valparaíso",
+                    "fecha": "16/07/2026"
+                }
+            ]
+        },
+        "casablanca": {
+            "nombre": "Casablanca",
+            "proyectos": 7,
+            "usuarios": 183,
+            "registros": 150,
+            "alertas": 5,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    15,
+                    19,
+                    20,
+                    19,
+                    20,
+                    24
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    9,
+                    11,
+                    11,
+                    9,
+                    9,
+                    11,
+                    13,
+                    13,
+                    11,
+                    11,
+                    13,
+                    16
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Casablanca 1",
+                    "estado": "Activo",
+                    "responsable": "Diego",
+                    "comuna": "Casablanca",
+                    "fecha": "16/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Casablanca 2",
+                    "estado": "En pausa",
+                    "responsable": "Camila",
+                    "comuna": "Casablanca",
+                    "fecha": "17/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Casablanca 3",
+                    "estado": "Finalizado",
+                    "responsable": "Pedro",
+                    "comuna": "Casablanca",
+                    "fecha": "18/07/2026"
+                }
+            ]
+        },
+        "vina_del_mar": {
+            "nombre": "Viña del Mar",
+            "proyectos": 2,
+            "usuarios": 26,
+            "registros": 307,
+            "alertas": 0,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    31,
+                    37,
+                    40,
+                    40,
+                    43,
+                    49
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    18,
+                    21,
+                    21,
+                    20,
+                    20,
+                    23,
+                    26,
+                    26,
+                    25,
+                    25,
+                    27,
+                    30
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Viña del Mar 1",
+                    "estado": "Activo",
+                    "responsable": "Camila",
+                    "comuna": "Viña del Mar",
+                    "fecha": "17/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Viña del Mar 2",
+                    "estado": "En pausa",
+                    "responsable": "Pedro",
+                    "comuna": "Viña del Mar",
+                    "fecha": "18/07/2026"
+                }
+            ]
+        },
+        "concon": {
+            "nombre": "Concón",
+            "proyectos": 7,
+            "usuarios": 49,
+            "registros": 464,
+            "alertas": 3,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    48,
+                    57,
+                    61,
+                    62,
+                    65,
+                    75
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    27,
+                    31,
+                    32,
+                    30,
+                    31,
+                    35,
+                    39,
+                    39,
+                    38,
+                    38,
+                    42,
+                    46
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Concón 1",
+                    "estado": "Activo",
+                    "responsable": "Pedro",
+                    "comuna": "Concón",
+                    "fecha": "18/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Concón 2",
+                    "estado": "En pausa",
+                    "responsable": "Valentina",
+                    "comuna": "Concón",
+                    "fecha": "19/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Concón 3",
+                    "estado": "Finalizado",
+                    "responsable": "Tomás",
+                    "comuna": "Concón",
+                    "fecha": "20/07/2026"
+                }
+            ]
+        },
+        "villa_alemana": {
+            "nombre": "Villa Alemana",
+            "proyectos": 2,
+            "usuarios": 72,
+            "registros": 621,
+            "alertas": 6,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    63,
+                    77,
+                    82,
+                    82,
+                    87,
+                    100
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    37,
+                    42,
+                    43,
+                    41,
+                    41,
+                    46,
+                    52,
+                    53,
+                    50,
+                    51,
+                    56,
+                    61
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Villa Alemana 1",
+                    "estado": "Activo",
+                    "responsable": "Valentina",
+                    "comuna": "Villa Alemana",
+                    "fecha": "19/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Villa Alemana 2",
+                    "estado": "En pausa",
+                    "responsable": "Tomás",
+                    "comuna": "Villa Alemana",
+                    "fecha": "20/07/2026"
+                }
+            ]
+        },
+        "quilpue": {
+            "nombre": "Quilpué",
+            "proyectos": 7,
+            "usuarios": 95,
+            "registros": 778,
+            "alertas": 1,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    80,
+                    97,
+                    103,
+                    103,
+                    110,
+                    126
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    46,
+                    53,
+                    54,
+                    51,
+                    52,
+                    58,
+                    65,
+                    66,
+                    63,
+                    64,
+                    70,
+                    77
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Quilpué 1",
+                    "estado": "Activo",
+                    "responsable": "Tomás",
+                    "comuna": "Quilpué",
+                    "fecha": "20/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Quilpué 2",
+                    "estado": "En pausa",
+                    "responsable": "Ana",
+                    "comuna": "Quilpué",
+                    "fecha": "21/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Quilpué 3",
+                    "estado": "Finalizado",
+                    "responsable": "Carlos",
+                    "comuna": "Quilpué",
+                    "fecha": "22/07/2026"
+                }
+            ]
+        },
+        "juan_fernandez": {
+            "nombre": "Juan Fernández",
+            "proyectos": 2,
+            "usuarios": 118,
+            "registros": 935,
+            "alertas": 4,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    96,
+                    116,
+                    124,
+                    124,
+                    132,
+                    151
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    55,
+                    63,
+                    65,
+                    61,
+                    62,
+                    70,
+                    78,
+                    79,
+                    76,
+                    77,
+                    84,
+                    93
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Juan Fernández 1",
+                    "estado": "Activo",
+                    "responsable": "Ana",
+                    "comuna": "Juan Fernández",
+                    "fecha": "21/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Juan Fernández 2",
+                    "estado": "En pausa",
+                    "responsable": "Carlos",
+                    "comuna": "Juan Fernández",
+                    "fecha": "22/07/2026"
+                }
+            ]
+        },
+        "quintero": {
+            "nombre": "Quintero",
+            "proyectos": 7,
+            "usuarios": 141,
+            "registros": 1092,
+            "alertas": 7,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    112,
+                    136,
+                    145,
+                    145,
+                    154,
+                    177
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    66,
+                    75,
+                    76,
+                    72,
+                    73,
+                    83,
+                    92,
+                    94,
+                    90,
+                    91,
+                    100,
+                    110
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Quintero 1",
+                    "estado": "Activo",
+                    "responsable": "Carlos",
+                    "comuna": "Quintero",
+                    "fecha": "22/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Quintero 2",
+                    "estado": "En pausa",
+                    "responsable": "María",
+                    "comuna": "Quintero",
+                    "fecha": "23/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Quintero 3",
+                    "estado": "Finalizado",
+                    "responsable": "Juan",
+                    "comuna": "Quintero",
+                    "fecha": "24/07/2026"
+                }
+            ]
+        },
+        "puchuncavi": {
+            "nombre": "Puchuncaví",
+            "proyectos": 2,
+            "usuarios": 164,
+            "registros": 99,
+            "alertas": 2,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    10,
+                    13,
+                    14,
+                    12,
+                    13,
+                    16
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    6,
+                    9,
+                    8,
+                    6,
+                    6,
+                    8,
+                    10,
+                    10,
+                    8,
+                    8,
+                    10,
+                    12
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Puchuncaví 1",
+                    "estado": "Activo",
+                    "responsable": "María",
+                    "comuna": "Puchuncaví",
+                    "fecha": "23/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Puchuncaví 2",
+                    "estado": "En pausa",
+                    "responsable": "Juan",
+                    "comuna": "Puchuncaví",
+                    "fecha": "24/07/2026"
+                }
+            ]
+        },
+        "catemu": {
+            "nombre": "Catemu",
+            "proyectos": 7,
+            "usuarios": 187,
+            "registros": 256,
+            "alertas": 5,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    26,
+                    31,
+                    33,
+                    34,
+                    36,
+                    41
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    15,
+                    18,
+                    18,
+                    16,
+                    16,
+                    19,
+                    22,
+                    22,
+                    20,
+                    20,
+                    23,
+                    26
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Catemu 1",
+                    "estado": "Activo",
+                    "responsable": "Juan",
+                    "comuna": "Catemu",
+                    "fecha": "24/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Catemu 2",
+                    "estado": "En pausa",
+                    "responsable": "Sofía",
+                    "comuna": "Catemu",
+                    "fecha": "25/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Catemu 3",
+                    "estado": "Finalizado",
+                    "responsable": "Diego",
+                    "comuna": "Catemu",
+                    "fecha": "26/07/2026"
+                }
+            ]
+        },
+        "llaillay": {
+            "nombre": "Llay-Llay",
+            "proyectos": 2,
+            "usuarios": 30,
+            "registros": 413,
+            "alertas": 0,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    42,
+                    51,
+                    55,
+                    55,
+                    58,
+                    67
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    24,
+                    28,
+                    29,
+                    27,
+                    27,
+                    31,
+                    35,
+                    35,
+                    34,
+                    34,
+                    37,
+                    41
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Llay-Llay 1",
+                    "estado": "Activo",
+                    "responsable": "Sofía",
+                    "comuna": "Llay-Llay",
+                    "fecha": "25/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Llay-Llay 2",
+                    "estado": "En pausa",
+                    "responsable": "Diego",
+                    "comuna": "Llay-Llay",
+                    "fecha": "26/07/2026"
+                }
+            ]
+        },
+        "panquehue": {
+            "nombre": "Panquehue",
+            "proyectos": 7,
+            "usuarios": 53,
+            "registros": 570,
+            "alertas": 3,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    58,
+                    71,
+                    75,
+                    75,
+                    80,
+                    92
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    34,
+                    39,
+                    39,
+                    37,
+                    38,
+                    43,
+                    48,
+                    48,
+                    46,
+                    47,
+                    52,
+                    57
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Panquehue 1",
+                    "estado": "Activo",
+                    "responsable": "Diego",
+                    "comuna": "Panquehue",
+                    "fecha": "26/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Panquehue 2",
+                    "estado": "En pausa",
+                    "responsable": "Camila",
+                    "comuna": "Panquehue",
+                    "fecha": "27/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Panquehue 3",
+                    "estado": "Finalizado",
+                    "responsable": "Pedro",
+                    "comuna": "Panquehue",
+                    "fecha": "28/07/2026"
+                }
+            ]
+        },
+        "san_felipe": {
+            "nombre": "San Felipe",
+            "proyectos": 2,
+            "usuarios": 76,
+            "registros": 727,
+            "alertas": 6,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    74,
+                    90,
+                    96,
+                    96,
+                    102,
+                    117
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    43,
+                    49,
+                    50,
+                    48,
+                    48,
+                    55,
+                    61,
+                    62,
+                    59,
+                    60,
+                    66,
+                    72
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto San Felipe 1",
+                    "estado": "Activo",
+                    "responsable": "Camila",
+                    "comuna": "San Felipe",
+                    "fecha": "27/07/2026"
+                },
+                {
+                    "nombre": "Proyecto San Felipe 2",
+                    "estado": "En pausa",
+                    "responsable": "Pedro",
+                    "comuna": "San Felipe",
+                    "fecha": "28/07/2026"
+                }
+            ]
+        },
+        "putaendo": {
+            "nombre": "Putaendo",
+            "proyectos": 7,
+            "usuarios": 99,
+            "registros": 884,
+            "alertas": 1,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    91,
+                    110,
+                    117,
+                    117,
+                    125,
+                    143
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    53,
+                    60,
+                    61,
+                    58,
+                    59,
+                    66,
+                    74,
+                    75,
+                    72,
+                    73,
+                    80,
+                    88
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Putaendo 1",
+                    "estado": "Activo",
+                    "responsable": "Pedro",
+                    "comuna": "Putaendo",
+                    "fecha": "28/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Putaendo 2",
+                    "estado": "En pausa",
+                    "responsable": "Valentina",
+                    "comuna": "Putaendo",
+                    "fecha": "01/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Putaendo 3",
+                    "estado": "Finalizado",
+                    "responsable": "Tomás",
+                    "comuna": "Putaendo",
+                    "fecha": "02/07/2026"
+                }
+            ]
+        },
+        "santa_maria": {
+            "nombre": "Santa María",
+            "proyectos": 2,
+            "usuarios": 122,
+            "registros": 1041,
+            "alertas": 4,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    107,
+                    129,
+                    138,
+                    138,
+                    146,
+                    168
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    62,
+                    71,
+                    72,
+                    68,
+                    69,
+                    78,
+                    87,
+                    89,
+                    85,
+                    86,
+                    94,
+                    104
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Santa María 1",
+                    "estado": "Activo",
+                    "responsable": "Valentina",
+                    "comuna": "Santa María",
+                    "fecha": "01/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Santa María 2",
+                    "estado": "En pausa",
+                    "responsable": "Tomás",
+                    "comuna": "Santa María",
+                    "fecha": "02/07/2026"
+                }
+            ]
+        },
+        "san_esteban": {
+            "nombre": "San Esteban",
+            "proyectos": 7,
+            "usuarios": 145,
+            "registros": 1198,
+            "alertas": 7,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    123,
+                    149,
+                    159,
+                    159,
+                    169,
+                    195
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    71,
+                    82,
+                    83,
+                    79,
+                    80,
+                    90,
+                    100,
+                    102,
+                    98,
+                    99,
+                    109,
+                    119
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto San Esteban 1",
+                    "estado": "Activo",
+                    "responsable": "Tomás",
+                    "comuna": "San Esteban",
+                    "fecha": "02/07/2026"
+                },
+                {
+                    "nombre": "Proyecto San Esteban 2",
+                    "estado": "En pausa",
+                    "responsable": "Ana",
+                    "comuna": "San Esteban",
+                    "fecha": "03/07/2026"
+                },
+                {
+                    "nombre": "Proyecto San Esteban 3",
+                    "estado": "Finalizado",
+                    "responsable": "Carlos",
+                    "comuna": "San Esteban",
+                    "fecha": "04/07/2026"
+                }
+            ]
+        },
+        "los_andes": {
+            "nombre": "Los Andes",
+            "proyectos": 2,
+            "usuarios": 168,
+            "registros": 205,
+            "alertas": 2,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    21,
+                    25,
+                    27,
+                    27,
+                    29,
+                    33
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    12,
+                    15,
+                    15,
+                    13,
+                    13,
+                    15,
+                    18,
+                    18,
+                    16,
+                    16,
+                    19,
+                    21
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Los Andes 1",
+                    "estado": "Activo",
+                    "responsable": "Ana",
+                    "comuna": "Los Andes",
+                    "fecha": "03/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Los Andes 2",
+                    "estado": "En pausa",
+                    "responsable": "Carlos",
+                    "comuna": "Los Andes",
+                    "fecha": "04/07/2026"
+                }
+            ]
+        },
+        "rinconada": {
+            "nombre": "Rinconada",
+            "proyectos": 7,
+            "usuarios": 191,
+            "registros": 362,
+            "alertas": 5,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    37,
+                    44,
+                    47,
+                    48,
+                    50,
+                    58
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    22,
+                    25,
+                    25,
+                    24,
+                    24,
+                    27,
+                    30,
+                    31,
+                    30,
+                    30,
+                    33,
+                    36
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Rinconada 1",
+                    "estado": "Activo",
+                    "responsable": "Carlos",
+                    "comuna": "Rinconada",
+                    "fecha": "04/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Rinconada 2",
+                    "estado": "En pausa",
+                    "responsable": "María",
+                    "comuna": "Rinconada",
+                    "fecha": "05/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Rinconada 3",
+                    "estado": "Finalizado",
+                    "responsable": "Juan",
+                    "comuna": "Rinconada",
+                    "fecha": "06/07/2026"
+                }
+            ]
+        },
+        "calle_larga": {
+            "nombre": "Calle Larga",
+            "proyectos": 2,
+            "usuarios": 34,
+            "registros": 519,
+            "alertas": 0,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    53,
+                    64,
+                    69,
+                    69,
+                    73,
+                    84
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    31,
+                    35,
+                    36,
+                    34,
+                    35,
+                    39,
+                    44,
+                    44,
+                    42,
+                    43,
+                    47,
+                    52
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Calle Larga 1",
+                    "estado": "Activo",
+                    "responsable": "María",
+                    "comuna": "Calle Larga",
+                    "fecha": "05/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Calle Larga 2",
+                    "estado": "En pausa",
+                    "responsable": "Juan",
+                    "comuna": "Calle Larga",
+                    "fecha": "06/07/2026"
+                }
+            ]
+        },
+        "zapallar": {
+            "nombre": "Zapallar",
+            "proyectos": 7,
+            "usuarios": 57,
+            "registros": 676,
+            "alertas": 3,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    69,
+                    84,
+                    89,
+                    89,
+                    95,
+                    109
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    40,
+                    46,
+                    47,
+                    44,
+                    45,
+                    51,
+                    57,
+                    58,
+                    55,
+                    56,
+                    61,
+                    67
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Zapallar 1",
+                    "estado": "Activo",
+                    "responsable": "Juan",
+                    "comuna": "Zapallar",
+                    "fecha": "06/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Zapallar 2",
+                    "estado": "En pausa",
+                    "responsable": "Sofía",
+                    "comuna": "Zapallar",
+                    "fecha": "07/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Zapallar 3",
+                    "estado": "Finalizado",
+                    "responsable": "Diego",
+                    "comuna": "Zapallar",
+                    "fecha": "08/07/2026"
+                }
+            ]
+        },
+        "papudo": {
+            "nombre": "Papudo",
+            "proyectos": 2,
+            "usuarios": 80,
+            "registros": 833,
+            "alertas": 6,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    86,
+                    104,
+                    111,
+                    111,
+                    118,
+                    135
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    50,
+                    57,
+                    58,
+                    55,
+                    56,
+                    63,
+                    70,
+                    71,
+                    68,
+                    69,
+                    76,
+                    83
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Papudo 1",
+                    "estado": "Activo",
+                    "responsable": "Sofía",
+                    "comuna": "Papudo",
+                    "fecha": "07/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Papudo 2",
+                    "estado": "En pausa",
+                    "responsable": "Diego",
+                    "comuna": "Papudo",
+                    "fecha": "08/07/2026"
+                }
+            ]
+        },
+        "la_ligua": {
+            "nombre": "La Ligua",
+            "proyectos": 7,
+            "usuarios": 103,
+            "registros": 990,
+            "alertas": 1,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    102,
+                    123,
+                    131,
+                    131,
+                    139,
+                    160
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    59,
+                    68,
+                    69,
+                    65,
+                    66,
+                    75,
+                    83,
+                    85,
+                    81,
+                    82,
+                    90,
+                    99
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto La Ligua 1",
+                    "estado": "Activo",
+                    "responsable": "Diego",
+                    "comuna": "La Ligua",
+                    "fecha": "08/07/2026"
+                },
+                {
+                    "nombre": "Proyecto La Ligua 2",
+                    "estado": "En pausa",
+                    "responsable": "Camila",
+                    "comuna": "La Ligua",
+                    "fecha": "09/07/2026"
+                },
+                {
+                    "nombre": "Proyecto La Ligua 3",
+                    "estado": "Finalizado",
+                    "responsable": "Pedro",
+                    "comuna": "La Ligua",
+                    "fecha": "10/07/2026"
+                }
+            ]
+        },
+        "petorca": {
+            "nombre": "Petorca",
+            "proyectos": 2,
+            "usuarios": 126,
+            "registros": 1147,
+            "alertas": 4,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    117,
+                    142,
+                    152,
+                    152,
+                    161,
+                    185
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    68,
+                    78,
+                    80,
+                    75,
+                    77,
+                    86,
+                    96,
+                    98,
+                    94,
+                    95,
+                    104,
+                    114
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Petorca 1",
+                    "estado": "Activo",
+                    "responsable": "Camila",
+                    "comuna": "Petorca",
+                    "fecha": "09/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Petorca 2",
+                    "estado": "En pausa",
+                    "responsable": "Pedro",
+                    "comuna": "Petorca",
+                    "fecha": "10/07/2026"
+                }
+            ]
+        },
+        "cabildo": {
+            "nombre": "Cabildo",
+            "proyectos": 7,
+            "usuarios": 149,
+            "registros": 154,
+            "alertas": 7,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    16,
+                    20,
+                    21,
+                    20,
+                    21,
+                    25
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    9,
+                    11,
+                    11,
+                    9,
+                    9,
+                    11,
+                    13,
+                    13,
+                    11,
+                    11,
+                    13,
+                    16
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    4,
+                    1,
+                    2
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Cabildo 1",
+                    "estado": "Activo",
+                    "responsable": "Pedro",
+                    "comuna": "Cabildo",
+                    "fecha": "10/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Cabildo 2",
+                    "estado": "En pausa",
+                    "responsable": "Valentina",
+                    "comuna": "Cabildo",
+                    "fecha": "11/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Cabildo 3",
+                    "estado": "Finalizado",
+                    "responsable": "Tomás",
+                    "comuna": "Cabildo",
+                    "fecha": "12/07/2026"
+                }
+            ]
+        },
+        "isla_de_pascua": {
+            "nombre": "Isla de Pascua",
+            "proyectos": 2,
+            "usuarios": 172,
+            "registros": 311,
+            "alertas": 2,
+            "grafico": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio"
+                ],
+                "valores": [
+                    32,
+                    38,
+                    41,
+                    41,
+                    44,
+                    50
+                ]
+            },
+            "graficoAnual": {
+                "meses": [
+                    "Enero",
+                    "Febrero",
+                    "Marzo",
+                    "Abril",
+                    "Mayo",
+                    "Junio",
+                    "Julio",
+                    "Agosto",
+                    "Septiembre",
+                    "Octubre",
+                    "Noviembre",
+                    "Diciembre"
+                ],
+                "valores": [
+                    18,
+                    21,
+                    21,
+                    20,
+                    20,
+                    23,
+                    26,
+                    26,
+                    25,
+                    25,
+                    27,
+                    30
+                ]
+            },
+            "graficoBarras": {
+                "proyectos": [
+                    "Activos",
+                    "En pausa",
+                    "Finalizados"
+                ],
+                "valores": [
+                    1,
+                    0,
+                    1
+                ]
+            },
+            "proyectosDetalle": [
+                {
+                    "nombre": "Proyecto Isla de Pascua 1",
+                    "estado": "Activo",
+                    "responsable": "Valentina",
+                    "comuna": "Isla de Pascua",
+                    "fecha": "11/07/2026"
+                },
+                {
+                    "nombre": "Proyecto Isla de Pascua 2",
+                    "estado": "En pausa",
+                    "responsable": "Tomás",
+                    "comuna": "Isla de Pascua",
+                    "fecha": "12/07/2026"
+                }
+            ]
+        }
+    }
+}

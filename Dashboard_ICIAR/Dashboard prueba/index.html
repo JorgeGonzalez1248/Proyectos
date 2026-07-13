@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICIAR | Monitoreo Territorial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">IC</div>
+        <div>
+            <strong>ICIAR</strong>
+            <span>Sistema de Monitoreo Territorial</span>
+        </div>
+    </div>
+
+    <nav class="topnav">
+        <button class="nav-btn active" data-section="mapa">Mapa</button>
+        <button class="nav-btn" data-section="estadisticas">Estadísticas</button>
+        <button class="nav-btn" data-section="proyectos">Proyectos</button>
+        <button class="nav-btn" data-section="reportes">Reportes</button>
+    </nav>
+</header>
+
+<main>
+    <section id="mapa" class="page-section active">
+        <div class="workspace">
+
+            <aside class="filters">
+                <h2>Filtros territoriales</h2>
+                <p>Configure los criterios de análisis.</p>
+
+                <label>Región</label>
+                <select>
+                    <option>Región de Valparaíso</option>
+                </select>
+
+                <label>Comuna</label>
+                <select id="filtroComuna">
+                    <option value="">Todas las comunas</option>
+                </select>
+
+                <label>Período</label>
+                <select id="filtroPeriodo">
+                    <option value="6">Últimos 6 meses</option>
+                    <option value="12">Último año</option>
+                </select>
+
+                <label>Indicador principal</label>
+                <select id="filtroDimension">
+                    <option value="registros">Registros</option>
+                    <option value="usuarios">Usuarios</option>
+                    <option value="proyectos">Proyectos</option>
+                    <option value="alertas">Alertas</option>
+                </select>
+
+                <article id="tarjetaIndicador" class="indicator-card" aria-live="polite">
+                    <div id="indicatorIcon" class="indicator-icon">📋</div>
+                    <div class="indicator-copy">
+                        <small>Indicador seleccionado</small>
+                        <strong id="indicatorTitle">Registros</strong>
+                        <span id="indicatorTerritory">Región de Valparaíso</span>
+                    </div>
+                    <strong id="indicatorValue" class="indicator-value">0</strong>
+                </article>
+                <button id="limpiarFiltros" class="secondary">Restablecer</button>
+                <button id="exportarSeleccion" class="secondary">Exportar selección</button>
+
+                <div class="pilot">
+                    <strong>Datos simulados — piloto</strong>
+                    <p>Información demostrativa para validar la interfaz.</p>
+                </div>
+            </aside>
+
+            <section class="map-panel">
+                <div class="panel-header">
+                    <div>
+                        <small>COBERTURA REGIONAL</small>
+                        <h1>Mapa territorial de Valparaíso</h1>
+                        <p>Pase el mouse para ver una vista previa. Haga clic para fijar una comuna.</p>
+                    </div>
+                    <span class="system"><i></i>Sistema operativo</span>
+                </div>
+
+                <div class="map-stage">
+                    <div class="legend legend-floating">
+                        <strong>Prioridad de Gestión Territorial</strong>
+                        <span><i style="background:#5dade2"></i> Gestión rutinaria</span>
+                        <span><i style="background:#7fbd68"></i> Gestión preventiva</span>
+                        <span><i style="background:#f4c542"></i> Gestión prioritaria</span>
+                        <span><i style="background:#f28c38"></i> Gestión intensiva</span>
+                        <span><i style="background:#d94b4b"></i> Gestión crítica</span>
+                    </div>
+                    <object
+                        id="mapaValparaiso"
+                        data="../mapas/mapa_chile_6_VA.svg"
+                        type="image/svg+xml">
+                    </object>
+
+                    <div id="hoverCard" class="hover-card" hidden>
+                        <div class="hover-head">
+                            <div>
+                                <small>VISTA PREVIA</small>
+                                <h3 id="hoverNombre">Comuna</h3>
+                            </div>
+                            <span id="hoverNivel">Medio</span>
+                        </div>
+
+                        <div class="hover-kpis">
+                            <div><small>Proyectos</small><strong id="hoverProyectos">0</strong></div>
+                            <div><small>Usuarios</small><strong id="hoverUsuarios">0</strong></div>
+                            <div><small>Registros</small><strong id="hoverRegistros">0</strong></div>
+                            <div><small>Alertas</small><strong id="hoverAlertas">0</strong></div>
+                        </div>
+
+                        <div class="mini-label">Tendencia de registros</div>
+                        <div id="hoverSparkline" class="sparkline"></div>
+
+                        <div class="mini-label">Estado de proyectos</div>
+                        <div id="hoverBars" class="mini-bars"></div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="detail">
+                <div class="detail-head">
+                    <div>
+                        <small id="modoFicha">RESUMEN REGIONAL</small>
+                        <h2 id="nombreFicha">Región de Valparaíso</h2>
+                    </div>
+                    <button id="limpiarSeleccion">×</button>
+                </div>
+
+                <div class="detail-state">
+                    <span id="estadoFicha">Estable</span>
+                    <em id="periodoFicha">Últimos 6 meses</em>
+                </div>
+
+                <div class="detail-kpis">
+                    <article><small>Proyectos</small><strong id="fichaProyectos">0</strong></article>
+                    <article><small>Usuarios</small><strong id="fichaUsuarios">0</strong></article>
+                    <article><small>Registros</small><strong id="fichaRegistros">0</strong></article>
+                    <article><small>Alertas</small><strong id="fichaAlertas">0</strong></article>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-title">
+                        <strong>Evolución de registros</strong>
+                        <span id="variacionFicha">—</span>
+                    </div>
+                    <div class="chart-box"><canvas id="graficoFichaLinea"></canvas></div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-title"><strong>Estado de proyectos</strong></div>
+                    <div class="chart-box small"><canvas id="graficoFichaBarras"></canvas></div>
+                </div>
+
+                <div class="projects-preview">
+                    <div class="chart-title">
+                        <strong>Proyectos destacados</strong>
+                        <span id="cantidadProyectosFicha">0</span>
+                    </div>
+                    <div id="listaProyectosFicha"></div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <section id="estadisticas" class="page-section">
+        <div class="content-page">
+            <h1>Estadísticas territoriales</h1>
+            <p id="tituloEstadisticas">Resumen de la Región de Valparaíso.</p>
+
+            <div class="summary-cards">
+                <article><small>Proyectos</small><strong id="estadisticaProyectos">0</strong></article>
+                <article><small>Usuarios</small><strong id="estadisticaUsuarios">0</strong></article>
+                <article><small>Registros</small><strong id="estadisticaRegistros">0</strong></article>
+                <article><small>Alertas</small><strong id="estadisticaAlertas">0</strong></article>
+            </div>
+
+            <div class="content-grid">
+                <article class="content-card">
+                    <h2>Evolución de registros</h2>
+                    <div class="large-chart"><canvas id="graficoEstadisticasLinea"></canvas></div>
+                </article>
+                <article class="content-card">
+                    <h2>Distribución de proyectos</h2>
+                    <div class="large-chart"><canvas id="graficoEstadisticasBarras"></canvas></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="page-section">
+        <div class="content-page">
+            <h1>Proyectos territoriales</h1>
+            <p id="tituloProyectos">Proyectos consolidados de la región.</p>
+
+            <article class="content-card table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Proyecto</th>
+                            <th>Comuna</th>
+                            <th>Responsable</th>
+                            <th>Estado</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaProyectos"></tbody>
+                </table>
+            </article>
+        </div>
+    </section>
+
+    <section id="reportes" class="page-section">
+        <div class="content-page">
+            <h1>Reportes</h1>
+            <p>Exporte la información del territorio seleccionado.</p>
+
+            <article class="content-card report-box">
+                <div>
+                    <h2 id="tituloReporte">Reporte regional</h2>
+                    <p>Incluye proyecto, comuna, responsable, estado y fecha.</p>
+                </div>
+                <button id="exportarReporte" class="primary auto">Descargar Excel</button>
+            </article>
+        </div>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
